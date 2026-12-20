@@ -1,0 +1,26 @@
+{
+  "name": "@ideascope/jobs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Project analysis, shared by the worker (BullMQ) and the API (in-process, no Redis).",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ideascope/analysis": "workspace:*",
+    "@ideascope/core": "workspace:*",
+    "@ideascope/db": "workspace:*",
+    "@ideascope/embeddings": "workspace:*",
+    "@ideascope/ingest": "workspace:*",
+    "@ideascope/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vitest": "5.0.5"
+  }
+}

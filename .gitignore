@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.next/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local notes and assistant instructions
+/.private/
+/CLAUDE.md
+/IdeaScope Guide.docx
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Playwright output
+e2e/.artifacts/
+
+# Database exports (scripts/export-slim.sh)
+*.dump

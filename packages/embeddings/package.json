@@ -1,0 +1,24 @@
+{
+  "name": "@ideascope/embeddings",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Embedding providers (Ollama, transformers.js) behind one interface, plus text preparation.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.1",
+    "@ideascope/core": "workspace:*",
+    "@ideascope/shared": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vitest": "5.0.5"
+  }
+}

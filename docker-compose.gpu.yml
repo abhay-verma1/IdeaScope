@@ -1,0 +1,15 @@
+# Optional: run Ollama (nomic-embed-text) on an NVIDIA GPU. Needs the NVIDIA driver on the
+# host and Docker Desktop's WSL 2 backend (or nvidia-container-toolkit on Linux).
+#
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d
+#
+# Kept separate so the default stack still starts on machines without an NVIDIA GPU.
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

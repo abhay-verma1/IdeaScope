@@ -1,0 +1,24 @@
+{
+  "name": "@ideascope/eval",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "M10 evaluation: labelled similarity pairs, model comparison, time backtest.",
+  "scripts": {
+    "pairs": "tsx --env-file-if-exists=../.env src/run-pairs.ts",
+    "backtest": "tsx --env-file-if-exists=../.env src/run-backtest.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ideascope/core": "workspace:*",
+    "@ideascope/db": "workspace:*",
+    "@ideascope/embeddings": "workspace:*",
+    "@ideascope/shared": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "vitest": "5.0.5"
+  }
+}

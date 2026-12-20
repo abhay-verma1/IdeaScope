@@ -1,0 +1,22 @@
+{
+  "name": "@ideascope/analysis",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ts-morph structural analysis of JS/TS repos (M9). ts-morph is added in M9.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vitest": "5.0.5"
+  },
+  "dependencies": {
+    "@ideascope/core": "workspace:*",
+    "ts-morph": "28.0.0"
+  }
+}

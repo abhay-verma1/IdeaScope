@@ -1,0 +1,17 @@
+packages:
+  - apps/*
+  - packages/*
+  - eval
+
+# pnpm blocks dependency install scripts by default (supply-chain protection).
+# true = allowed, false = reviewed and deliberately denied.
+allowBuilds:
+  # Downloads its native binary.
+  esbuild: true
+  # BullMQ's optional native msgpack speed-up.
+  msgpackr-extract: true
+  # transformers.js runtime. The CPU binaries for linux/darwin/win32 ship inside the package;
+  # the script only fetches optional GPU (CUDA) binaries we don't use.
+  onnxruntime-node: false
+  # Post-install version check only.
+  protobufjs: false

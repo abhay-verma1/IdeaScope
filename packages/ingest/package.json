@@ -1,0 +1,26 @@
+{
+  "name": "@ideascope/ingest",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GitHub (and later Reddit) ingestion: search slicing, rate limiting, filtering, normalisation.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ideascope/core": "workspace:*",
+    "@ideascope/shared": "workspace:*",
+    "@octokit/core": "7.0.8",
+    "@octokit/plugin-retry": "8.1.1",
+    "@octokit/plugin-throttling": "11.0.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vitest": "5.0.5"
+  }
+}

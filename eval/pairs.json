@@ -1,0 +1,1091 @@
+[
+  {
+    "id": "i01-1",
+    "idea": {
+      "title": "Chat with your PDFs",
+      "description": "Upload PDF documents and ask questions about them; an LLM answers using retrieved passages, with citations to the pages."
+    },
+    "repo": "bhaskatripathi/pdfGPT",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Chat with the contents of a PDF using GPT."
+  },
+  {
+    "id": "i01-2",
+    "idea": {
+      "title": "Chat with your PDFs",
+      "description": "Upload PDF documents and ask questions about them; an LLM answers using retrieved passages, with citations to the pages."
+    },
+    "repo": "datvodinh/rag-chatbot",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Chat with multiple PDFs locally."
+  },
+  {
+    "id": "i01-3",
+    "idea": {
+      "title": "Chat with your PDFs",
+      "description": "Upload PDF documents and ask questions about them; an LLM answers using retrieved passages, with citations to the pages."
+    },
+    "repo": "mayooear/ai-pdf-chatbot-langchain",
+    "similar": true,
+    "kind": "positive",
+    "reason": "AI PDF chatbot built with LangChain."
+  },
+  {
+    "id": "i01-4",
+    "idea": {
+      "title": "Chat with your PDFs",
+      "description": "Upload PDF documents and ask questions about them; an LLM answers using retrieved passages, with citations to the pages."
+    },
+    "repo": "lancedb/vectordb-recipes",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Tutorials and examples for vector search, not a PDF chat app."
+  },
+  {
+    "id": "i01-5",
+    "idea": {
+      "title": "Chat with your PDFs",
+      "description": "Upload PDF documents and ask questions about them; an LLM answers using retrieved passages, with citations to the pages."
+    },
+    "repo": "xitanggg/open-resume",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Parses PDFs, but is a resume builder."
+  },
+  {
+    "id": "i01-6",
+    "idea": {
+      "title": "Chat with your PDFs",
+      "description": "Upload PDF documents and ask questions about them; an LLM answers using retrieved passages, with citations to the pages."
+    },
+    "repo": "Veirt/weathr",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Terminal weather app."
+  },
+  {
+    "id": "i02-1",
+    "idea": {
+      "title": "Personal expense tracker",
+      "description": "Log daily spending by category and see monthly charts of where the money goes."
+    },
+    "repo": "Tanq16/ExpenseOwl",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Self-hosted expense tracker."
+  },
+  {
+    "id": "i02-2",
+    "idea": {
+      "title": "Personal expense tracker",
+      "description": "Log daily spending by category and see monthly charts of where the money goes."
+    },
+    "repo": "Spikeysanju/Expenso",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Minimal expense tracker app."
+  },
+  {
+    "id": "i02-3",
+    "idea": {
+      "title": "Personal expense tracker",
+      "description": "Log daily spending by category and see monthly charts of where the money goes."
+    },
+    "repo": "eddyharrington/Tendie-Tracker",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Web app for tracking expenses and budgets."
+  },
+  {
+    "id": "i02-4",
+    "idea": {
+      "title": "Personal expense tracker",
+      "description": "Log daily spending by category and see monthly charts of where the money goes."
+    },
+    "repo": "kaushikjadhav01/Stock-Market-Prediction-Web-App-using-Machine-Learning-And-Sentiment-Analysis",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Finance, but stock prediction."
+  },
+  {
+    "id": "i02-5",
+    "idea": {
+      "title": "Personal expense tracker",
+      "description": "Log daily spending by category and see monthly charts of where the money goes."
+    },
+    "repo": "datarobot/syftr",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "\"Budget\" means compute budget for agent workflows."
+  },
+  {
+    "id": "i02-6",
+    "idea": {
+      "title": "Personal expense tracker",
+      "description": "Log daily spending by category and see monthly charts of where the money goes."
+    },
+    "repo": "bedimcode/portfolio-responsive-complete",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Portfolio website."
+  },
+  {
+    "id": "i03-1",
+    "idea": {
+      "title": "URL shortener",
+      "description": "Turn long links into short ones with custom aliases and click statistics."
+    },
+    "repo": "SinTan1729/chhoto-url",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Self-hosted URL shortener."
+  },
+  {
+    "id": "i03-2",
+    "idea": {
+      "title": "URL shortener",
+      "description": "Turn long links into short ones with custom aliases and click statistics."
+    },
+    "repo": "pheralb/slug",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Open-source URL shortener (T3 stack)."
+  },
+  {
+    "id": "i03-3",
+    "idea": {
+      "title": "URL shortener",
+      "description": "Turn long links into short ones with custom aliases and click statistics."
+    },
+    "repo": "vincenzo-afk/SnapLink",
+    "similar": true,
+    "kind": "positive",
+    "reason": "URL shortener with aliases and click analytics."
+  },
+  {
+    "id": "i03-4",
+    "idea": {
+      "title": "URL shortener",
+      "description": "Turn long links into short ones with custom aliases and click statistics."
+    },
+    "repo": "Kyrela/FixTweetBot",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Rewrites social links in Discord; not a shortener."
+  },
+  {
+    "id": "i03-5",
+    "idea": {
+      "title": "URL shortener",
+      "description": "Turn long links into short ones with custom aliases and click statistics."
+    },
+    "repo": "rocksdanister/weather",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Windows weather app."
+  },
+  {
+    "id": "i04-1",
+    "idea": {
+      "title": "Weather app",
+      "description": "Show the current weather and a 7-day forecast for your location with clear visuals."
+    },
+    "repo": "breezy-weather/breezy-weather",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Feature-rich weather app."
+  },
+  {
+    "id": "i04-2",
+    "idea": {
+      "title": "Weather app",
+      "description": "Show the current weather and a 7-day forecast for your location with clear visuals."
+    },
+    "repo": "bmaroti9/Overmorrow",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Material design weather app."
+  },
+  {
+    "id": "i04-3",
+    "idea": {
+      "title": "Weather app",
+      "description": "Show the current weather and a 7-day forecast for your location with clear visuals."
+    },
+    "repo": "m-sehrawat/Weather-App",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Web app showing a weather forecast from an API."
+  },
+  {
+    "id": "i04-4",
+    "idea": {
+      "title": "Weather app",
+      "description": "Show the current weather and a 7-day forecast for your location with clear visuals."
+    },
+    "repo": "Soham-Deshpande/Stock-TFT",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Time-series forecasting, but of stock prices."
+  },
+  {
+    "id": "i04-5",
+    "idea": {
+      "title": "Weather app",
+      "description": "Show the current weather and a 7-day forecast for your location with clear visuals."
+    },
+    "repo": "Tanq16/ExpenseOwl",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Expense tracker."
+  },
+  {
+    "id": "i05-1",
+    "idea": {
+      "title": "To-do list app",
+      "description": "Add, complete and organise daily tasks with due dates and reminders."
+    },
+    "repo": "sabinbajracharya/fluttery-todo",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Todo app in Flutter."
+  },
+  {
+    "id": "i05-2",
+    "idea": {
+      "title": "To-do list app",
+      "description": "Add, complete and organise daily tasks with due dates and reminders."
+    },
+    "repo": "wisnukurniawan/Compose-ToDo",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Android to-do app."
+  },
+  {
+    "id": "i05-3",
+    "idea": {
+      "title": "To-do list app",
+      "description": "Add, complete and organise daily tasks with due dates and reminders."
+    },
+    "repo": "maciekt07/TodoApp",
+    "similar": true,
+    "kind": "positive",
+    "reason": "React todo app."
+  },
+  {
+    "id": "i05-4",
+    "idea": {
+      "title": "To-do list app",
+      "description": "Add, complete and organise daily tasks with due dates and reminders."
+    },
+    "repo": "Ratimon/openquok-monorepo",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Social media scheduling suite, not a task list."
+  },
+  {
+    "id": "i05-5",
+    "idea": {
+      "title": "To-do list app",
+      "description": "Add, complete and organise daily tasks with due dates and reminders."
+    },
+    "repo": "rendercv/rendercv",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Resume builder."
+  },
+  {
+    "id": "i06-1",
+    "idea": {
+      "title": "Resume builder",
+      "description": "Fill in your experience and export a clean, professional PDF resume from templates."
+    },
+    "repo": "reactive-resume/reactive-resume",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Resume builder."
+  },
+  {
+    "id": "i06-2",
+    "idea": {
+      "title": "Resume builder",
+      "description": "Fill in your experience and export a clean, professional PDF resume from templates."
+    },
+    "repo": "sadanandpai/resume-builder",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Single-page resume builder."
+  },
+  {
+    "id": "i06-3",
+    "idea": {
+      "title": "Resume builder",
+      "description": "Fill in your experience and export a clean, professional PDF resume from templates."
+    },
+    "repo": "rendercv/rendercv",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Resume builder for academics and engineers."
+  },
+  {
+    "id": "i06-4",
+    "idea": {
+      "title": "Resume builder",
+      "description": "Fill in your experience and export a clean, professional PDF resume from templates."
+    },
+    "repo": "ganainy/VibeHired-ai",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Job application tracker that tailors CVs; not a builder."
+  },
+  {
+    "id": "i06-5",
+    "idea": {
+      "title": "Resume builder",
+      "description": "Fill in your experience and export a clean, professional PDF resume from templates."
+    },
+    "repo": "craftzdog/react-native-animated-todo",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Todo app."
+  },
+  {
+    "id": "i07-1",
+    "idea": {
+      "title": "Password manager",
+      "description": "Store passwords in an encrypted vault and autofill them, synced across devices."
+    },
+    "repo": "aliasvault/aliasvault",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Encrypted, self-hostable password manager."
+  },
+  {
+    "id": "i07-2",
+    "idea": {
+      "title": "Password manager",
+      "description": "Store passwords in an encrypted vault and autofill them, synced across devices."
+    },
+    "repo": "AChep/keyguard-app",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Password manager for Bitwarden and KeePass."
+  },
+  {
+    "id": "i07-3",
+    "idea": {
+      "title": "Password manager",
+      "description": "Store passwords in an encrypted vault and autofill them, synced across devices."
+    },
+    "repo": "OneKeePass/desktop",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Desktop password manager."
+  },
+  {
+    "id": "i07-4",
+    "idea": {
+      "title": "Password manager",
+      "description": "Store passwords in an encrypted vault and autofill them, synced across devices."
+    },
+    "repo": "efchatz/pandora",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Red-team tool that extracts credentials from password managers."
+  },
+  {
+    "id": "i07-5",
+    "idea": {
+      "title": "Password manager",
+      "description": "Store passwords in an encrypted vault and autofill them, synced across devices."
+    },
+    "repo": "codewithsadee/vcard-personal-portfolio",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Portfolio website."
+  },
+  {
+    "id": "i08-1",
+    "idea": {
+      "title": "Recipe manager",
+      "description": "Save recipes, plan weekly meals and generate a grocery list."
+    },
+    "repo": "TomBursch/kitchenowl",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Grocery list and recipe manager."
+  },
+  {
+    "id": "i08-2",
+    "idea": {
+      "title": "Recipe manager",
+      "description": "Save recipes, plan weekly meals and generate a grocery list."
+    },
+    "repo": "microsoft/computervision-recipes",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "\"Recipes\" are computer-vision code samples."
+  },
+  {
+    "id": "i08-3",
+    "idea": {
+      "title": "Recipe manager",
+      "description": "Save recipes, plan weekly meals and generate a grocery list."
+    },
+    "repo": "neuralmagic/sparseml",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "\"Recipes\" for neural network sparsification."
+  },
+  {
+    "id": "i08-4",
+    "idea": {
+      "title": "Recipe manager",
+      "description": "Save recipes, plan weekly meals and generate a grocery list."
+    },
+    "repo": "craftzdog/react-native-animated-todo",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Todo app."
+  },
+  {
+    "id": "i09-1",
+    "idea": {
+      "title": "Markdown editor",
+      "description": "A desktop markdown editor with live preview and folders of notes."
+    },
+    "repo": "fynnfluegge/rocketnotes",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Markdown editor (with AI features)."
+  },
+  {
+    "id": "i09-2",
+    "idea": {
+      "title": "Markdown editor",
+      "description": "A desktop markdown editor with live preview and folders of notes."
+    },
+    "repo": "hakanu/pervane",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Plain-text note taking and markdown editor."
+  },
+  {
+    "id": "i09-3",
+    "idea": {
+      "title": "Markdown editor",
+      "description": "A desktop markdown editor with live preview and folders of notes."
+    },
+    "repo": "prathamVaidya/supercode-tinymce-plugin",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Source-code plugin for a rich text editor."
+  },
+  {
+    "id": "i09-4",
+    "idea": {
+      "title": "Markdown editor",
+      "description": "A desktop markdown editor with live preview and folders of notes."
+    },
+    "repo": "sbdh11/KarmaBot",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Discord bot."
+  },
+  {
+    "id": "i10-1",
+    "idea": {
+      "title": "Habit tracker",
+      "description": "Track daily habits, streaks and reminders."
+    },
+    "repo": "kb019/sprout",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Habit tracker in the terminal."
+  },
+  {
+    "id": "i10-2",
+    "idea": {
+      "title": "Habit tracker",
+      "description": "Track daily habits, streaks and reminders."
+    },
+    "repo": "DennisBauer/RecurringExpenseTracker",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Tracks recurring expenses, not habits."
+  },
+  {
+    "id": "i10-3",
+    "idea": {
+      "title": "Habit tracker",
+      "description": "Track daily habits, streaks and reminders."
+    },
+    "repo": "microsoft/AzUrlShortener",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "URL shortener."
+  },
+  {
+    "id": "i11-1",
+    "idea": {
+      "title": "AI Discord bot",
+      "description": "A Discord bot that answers questions in channels using ChatGPT."
+    },
+    "repo": "TuringAI-Team/chatgpt-discord-bot",
+    "similar": true,
+    "kind": "positive",
+    "reason": "AI-powered Discord bot."
+  },
+  {
+    "id": "i11-2",
+    "idea": {
+      "title": "AI Discord bot",
+      "description": "A Discord bot that answers questions in channels using ChatGPT."
+    },
+    "repo": "iTzArshia/GPT-Discord-Bot",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Discord bot using OpenAI models."
+  },
+  {
+    "id": "i11-3",
+    "idea": {
+      "title": "AI Discord bot",
+      "description": "A Discord bot that answers questions in channels using ChatGPT."
+    },
+    "repo": "father-bot/chatgpt_telegram_bot",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Same idea on Telegram, not Discord."
+  },
+  {
+    "id": "i11-4",
+    "idea": {
+      "title": "AI Discord bot",
+      "description": "A Discord bot that answers questions in channels using ChatGPT."
+    },
+    "repo": "sbdh11/KarmaBot",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Discord bot for music and utilities, no AI."
+  },
+  {
+    "id": "i11-5",
+    "idea": {
+      "title": "AI Discord bot",
+      "description": "A Discord bot that answers questions in channels using ChatGPT."
+    },
+    "repo": "rafsoh/dimeApp",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Expense tracker."
+  },
+  {
+    "id": "i12-1",
+    "idea": {
+      "title": "AI Telegram bot",
+      "description": "A Telegram bot that chats with users through GPT."
+    },
+    "repo": "father-bot/chatgpt_telegram_bot",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Telegram bot with ChatGPT."
+  },
+  {
+    "id": "i12-2",
+    "idea": {
+      "title": "AI Telegram bot",
+      "description": "A Telegram bot that chats with users through GPT."
+    },
+    "repo": "nalgeon/pokitoki",
+    "similar": true,
+    "kind": "positive",
+    "reason": "AI Telegram bot."
+  },
+  {
+    "id": "i12-3",
+    "idea": {
+      "title": "AI Telegram bot",
+      "description": "A Telegram bot that chats with users through GPT."
+    },
+    "repo": "yesbhautik/Master-AI-BOT",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Telegram bot powered by GPT-4 Turbo."
+  },
+  {
+    "id": "i12-4",
+    "idea": {
+      "title": "AI Telegram bot",
+      "description": "A Telegram bot that chats with users through GPT."
+    },
+    "repo": "telegram-bot-sdk/telegram-bot-sdk",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "A PHP SDK for building bots, not a bot."
+  },
+  {
+    "id": "i12-5",
+    "idea": {
+      "title": "AI Telegram bot",
+      "description": "A Telegram bot that chats with users through GPT."
+    },
+    "repo": "bmaroti9/Overmorrow",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Weather app."
+  },
+  {
+    "id": "i13-1",
+    "idea": {
+      "title": "Developer portfolio website",
+      "description": "A responsive personal portfolio site showing projects, skills and contact details."
+    },
+    "repo": "codewithsadee/vcard-personal-portfolio",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Responsive personal portfolio website."
+  },
+  {
+    "id": "i13-2",
+    "idea": {
+      "title": "Developer portfolio website",
+      "description": "A responsive personal portfolio site showing projects, skills and contact details."
+    },
+    "repo": "bedimcode/responsive-portfolio-website-Alexa",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Responsive portfolio website."
+  },
+  {
+    "id": "i13-3",
+    "idea": {
+      "title": "Developer portfolio website",
+      "description": "A responsive personal portfolio site showing projects, skills and contact details."
+    },
+    "repo": "codebucks27/Next.js-Developer-Portfolio-Starter-Code",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Next.js portfolio website."
+  },
+  {
+    "id": "i13-4",
+    "idea": {
+      "title": "Developer portfolio website",
+      "description": "A responsive personal portfolio site showing projects, skills and contact details."
+    },
+    "repo": "zivong/jekyll-theme-hamilton",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Blog theme, not a portfolio."
+  },
+  {
+    "id": "i13-5",
+    "idea": {
+      "title": "Developer portfolio website",
+      "description": "A responsive personal portfolio site showing projects, skills and contact details."
+    },
+    "repo": "efchatz/pandora",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Credential extraction tool."
+  },
+  {
+    "id": "i14-1",
+    "idea": {
+      "title": "Online store",
+      "description": "An e-commerce shop with a product catalogue, cart, checkout and admin dashboard."
+    },
+    "repo": "evershopcommerce/evershop",
+    "similar": true,
+    "kind": "positive",
+    "reason": "TypeScript e-commerce platform."
+  },
+  {
+    "id": "i14-2",
+    "idea": {
+      "title": "Online store",
+      "description": "An e-commerce shop with a product catalogue, cart, checkout and admin dashboard."
+    },
+    "repo": "sadmann7/skateshop",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Open-source e-commerce shop."
+  },
+  {
+    "id": "i14-3",
+    "idea": {
+      "title": "Online store",
+      "description": "An e-commerce shop with a product catalogue, cart, checkout and admin dashboard."
+    },
+    "repo": "ethanniser/NextFaster",
+    "similar": true,
+    "kind": "positive",
+    "reason": "E-commerce template."
+  },
+  {
+    "id": "i14-4",
+    "idea": {
+      "title": "Online store",
+      "description": "An e-commerce shop with a product catalogue, cart, checkout and admin dashboard."
+    },
+    "repo": "AgriciDaniel/claude-seo",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "SEO skill for Claude Code; mentions e-commerce."
+  },
+  {
+    "id": "i14-5",
+    "idea": {
+      "title": "Online store",
+      "description": "An e-commerce shop with a product catalogue, cart, checkout and admin dashboard."
+    },
+    "repo": "apify/apify-mcp-server",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "MCP server for scraping, including e-commerce sites."
+  },
+  {
+    "id": "i14-6",
+    "idea": {
+      "title": "Online store",
+      "description": "An e-commerce shop with a product catalogue, cart, checkout and admin dashboard."
+    },
+    "repo": "rendercv/rendercv",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Resume builder."
+  },
+  {
+    "id": "i15-1",
+    "idea": {
+      "title": "Movie recommendation system",
+      "description": "Recommend movies based on what a user liked, using content-based filtering."
+    },
+    "repo": "inboxpraveen/Movie-Recommendation-System",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Content-based movie recommendations."
+  },
+  {
+    "id": "i15-2",
+    "idea": {
+      "title": "Movie recommendation system",
+      "description": "Recommend movies based on what a user liked, using content-based filtering."
+    },
+    "repo": "a-partovii/MovieDude",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Content-based movie recommendation system."
+  },
+  {
+    "id": "i15-3",
+    "idea": {
+      "title": "Movie recommendation system",
+      "description": "Recommend movies based on what a user liked, using content-based filtering."
+    },
+    "repo": "devaldaki3/CineMatch",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Movie recommendation engine."
+  },
+  {
+    "id": "i15-4",
+    "idea": {
+      "title": "Movie recommendation system",
+      "description": "Recommend movies based on what a user liked, using content-based filtering."
+    },
+    "repo": "vojay-dev/gemini-movie-detectives-api",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Movie quiz game, not recommendations."
+  },
+  {
+    "id": "i15-5",
+    "idea": {
+      "title": "Movie recommendation system",
+      "description": "Recommend movies based on what a user liked, using content-based filtering."
+    },
+    "repo": "Aryia-Behroziuan/neurons",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Notes on neural networks."
+  },
+  {
+    "id": "i15-6",
+    "idea": {
+      "title": "Movie recommendation system",
+      "description": "Recommend movies based on what a user liked, using content-based filtering."
+    },
+    "repo": "Voldrix/Tellor",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Kanban todo app."
+  },
+  {
+    "id": "i16-1",
+    "idea": {
+      "title": "Realtime chat app",
+      "description": "Group chat with rooms, typing indicators and message history over WebSockets."
+    },
+    "repo": "fluxerapp/fluxer",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Instant messaging and VoIP chat app."
+  },
+  {
+    "id": "i16-2",
+    "idea": {
+      "title": "Realtime chat app",
+      "description": "Group chat with rooms, typing indicators and message history over WebSockets."
+    },
+    "repo": "adrianhajdin/project_chat_application",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Realtime chat application tutorial."
+  },
+  {
+    "id": "i16-3",
+    "idea": {
+      "title": "Realtime chat app",
+      "description": "Group chat with rooms, typing indicators and message history over WebSockets."
+    },
+    "repo": "minimaxir/simpleaichat",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Python package for talking to LLM chat APIs."
+  },
+  {
+    "id": "i16-4",
+    "idea": {
+      "title": "Realtime chat app",
+      "description": "Group chat with rooms, typing indicators and message history over WebSockets."
+    },
+    "repo": "HKUDS/nanobot",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Personal AI agent framework."
+  },
+  {
+    "id": "i16-5",
+    "idea": {
+      "title": "Realtime chat app",
+      "description": "Group chat with rooms, typing indicators and message history over WebSockets."
+    },
+    "repo": "sadanandpai/resume-builder",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Resume builder."
+  },
+  {
+    "id": "i17-1",
+    "idea": {
+      "title": "Stock price prediction",
+      "description": "Predict stock prices from historical data with an LSTM or transformer model."
+    },
+    "repo": "hungchun-lin/Stock-price-prediction-using-GAN",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Stock prediction with LSTM and GAN."
+  },
+  {
+    "id": "i17-2",
+    "idea": {
+      "title": "Stock price prediction",
+      "description": "Predict stock prices from historical data with an LSTM or transformer model."
+    },
+    "repo": "Soham-Deshpande/Stock-TFT",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Stock price prediction with a Temporal Fusion Transformer."
+  },
+  {
+    "id": "i17-3",
+    "idea": {
+      "title": "Stock price prediction",
+      "description": "Predict stock prices from historical data with an LSTM or transformer model."
+    },
+    "repo": "mltrev23/snp500_stock_prediction",
+    "similar": true,
+    "kind": "positive",
+    "reason": "S&P 500 prediction with a transformer."
+  },
+  {
+    "id": "i17-4",
+    "idea": {
+      "title": "Stock price prediction",
+      "description": "Predict stock prices from historical data with an LSTM or transformer model."
+    },
+    "repo": "Zproger/Aurum",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Personal finance tracker, no prediction."
+  },
+  {
+    "id": "i17-5",
+    "idea": {
+      "title": "Stock price prediction",
+      "description": "Predict stock prices from historical data with an LSTM or transformer model."
+    },
+    "repo": "kb019/sprout",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Habit tracker."
+  },
+  {
+    "id": "i18-1",
+    "idea": {
+      "title": "AI flashcard generator",
+      "description": "Turn lecture notes into flashcards and quizzes for spaced repetition."
+    },
+    "repo": "thomashirtz/zhongwen-anki",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Turns vocabulary into Anki flashcards."
+  },
+  {
+    "id": "i18-2",
+    "idea": {
+      "title": "AI flashcard generator",
+      "description": "Turn lecture notes into flashcards and quizzes for spaced repetition."
+    },
+    "repo": "ArunKumar200510/Edu-Quest",
+    "similar": true,
+    "kind": "positive",
+    "reason": "AI learning app with personalised quizzes and flashcards."
+  },
+  {
+    "id": "i18-3",
+    "idea": {
+      "title": "AI flashcard generator",
+      "description": "Turn lecture notes into flashcards and quizzes for spaced repetition."
+    },
+    "repo": "CaviraOSS/PageLM",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Turns study materials into learning aids (NotebookLM-like)."
+  },
+  {
+    "id": "i18-4",
+    "idea": {
+      "title": "AI flashcard generator",
+      "description": "Turn lecture notes into flashcards and quizzes for spaced repetition."
+    },
+    "repo": "srid/neuron",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Zettelkasten note-taking, no flashcards."
+  },
+  {
+    "id": "i18-5",
+    "idea": {
+      "title": "AI flashcard generator",
+      "description": "Turn lecture notes into flashcards and quizzes for spaced repetition."
+    },
+    "repo": "Kyrela/FixTweetBot",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Discord link-fixing bot."
+  },
+  {
+    "id": "i18-6",
+    "idea": {
+      "title": "AI flashcard generator",
+      "description": "Turn lecture notes into flashcards and quizzes for spaced repetition."
+    },
+    "repo": "breezy-weather/breezy-weather",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Weather app."
+  },
+  {
+    "id": "i19-1",
+    "idea": {
+      "title": "Kanban board",
+      "description": "A drag-and-drop kanban board for tasks with columns and labels."
+    },
+    "repo": "ramazancetinkaya/todolist",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Kanban-based todo list application."
+  },
+  {
+    "id": "i19-2",
+    "idea": {
+      "title": "Kanban board",
+      "description": "A drag-and-drop kanban board for tasks with columns and labels."
+    },
+    "repo": "Voldrix/Tellor",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Single-user kanban todo app."
+  },
+  {
+    "id": "i19-3",
+    "idea": {
+      "title": "Kanban board",
+      "description": "A drag-and-drop kanban board for tasks with columns and labels."
+    },
+    "repo": "ganainy/VibeHired-ai",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Job application tracker."
+  },
+  {
+    "id": "i19-4",
+    "idea": {
+      "title": "Kanban board",
+      "description": "A drag-and-drop kanban board for tasks with columns and labels."
+    },
+    "repo": "AChep/keyguard-app",
+    "similar": false,
+    "kind": "easy_negative",
+    "reason": "Password manager."
+  },
+  {
+    "id": "i20-1",
+    "idea": {
+      "title": "Personal finance dashboard",
+      "description": "A self-hosted app showing net worth, budgets and income across accounts."
+    },
+    "repo": "Zproger/Aurum",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Self-hosted personal finance OS: net worth, budgets, income."
+  },
+  {
+    "id": "i20-2",
+    "idea": {
+      "title": "Personal finance dashboard",
+      "description": "A self-hosted app showing net worth, budgets and income across accounts."
+    },
+    "repo": "letehaha/moneymatter",
+    "similar": true,
+    "kind": "positive",
+    "reason": "Self-hosted budget tracker and personal finance app."
+  },
+  {
+    "id": "i20-3",
+    "idea": {
+      "title": "Personal finance dashboard",
+      "description": "A self-hosted app showing net worth, budgets and income across accounts."
+    },
+    "repo": "mltrev23/snp500_stock_prediction",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "Finance, but stock prediction."
+  },
+  {
+    "id": "i20-4",
+    "idea": {
+      "title": "Personal finance dashboard",
+      "description": "A self-hosted app showing net worth, budgets and income across accounts."
+    },
+    "repo": "datarobot/syftr",
+    "similar": false,
+    "kind": "hard_negative",
+    "reason": "\"Budget\" means compute budget."
+  }
+]

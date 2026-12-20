@@ -1,0 +1,383 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #eef2f8;
+  --surface: #ffffff;
+  --surface-muted: #f1f4fa;
+  --foreground: #0b1b3f;
+  --muted: #4d5c7d;
+  --border: #dbe2ee;
+  --primary: #1d4ed8;
+  --primary-hover: #1e3a8a;
+  --primary-foreground: #ffffff;
+  /* A soft blue shade at the top that fades into the page. */
+  --band-from: #dbe5f7;
+  --band-via: #e6ecf8;
+  --band-to: #eef2f8;
+  --on-band: #0b1b3f;
+  --on-band-muted: #4d5c7d;
+  --on-band-hover: rgb(29 78 216 / 0.07);
+  --cta: #1d4ed8;
+  --cta-hover: #1e3a8a;
+  --cta-foreground: #ffffff;
+  --grad-from: #2563eb;
+  --grad-to: #1e3a8a;
+  --grad-foreground: #ffffff;
+  /* Neutral lift shadow for hovered cards (a shadow, not a coloured glow). */
+  --lift-shadow: 0 8px 24px -12px rgb(11 27 63 / 0.22);
+  --pattern: #1d3f8f;
+  --pattern-opacity: 0.045;
+  /* Chart marks, validated with the dataviz palette checks against --surface (#ffffff). */
+  --chart-bar: #2a78d6;
+  --chart-ref: #0b1b3f;
+  /* Sticky header: solid white, a step brighter than the dim page, so it stands apart. */
+  --header-bg: #ffffff;
+  --header-shadow: 0 6px 20px -14px rgb(11 27 63 / 0.35);
+  color-scheme: light;
+}
+
+.dark {
+  --background: #0b1220;
+  --surface: #111a2e;
+  --surface-muted: #17223a;
+  --foreground: #e6edf8;
+  --muted: #9aa8c4;
+  --border: #23314f;
+  /* Light blue for links and accents on navy (clears 4.5:1 on the surface). */
+  --primary: #60a5fa;
+  --primary-hover: #93c5fd;
+  --primary-foreground: #0b1220;
+  --band-from: #101b37;
+  --band-via: #0d1530;
+  --band-to: #0b1220;
+  --on-band: #e6edf8;
+  --on-band-muted: #b4c2dd;
+  --on-band-hover: rgb(255 255 255 / 0.07);
+  --cta: #2563eb;
+  --cta-hover: #1e3a8a;
+  --cta-foreground: #ffffff;
+  /* The same blue -> dark blue gradient as light mode. */
+  --grad-from: #2563eb;
+  --grad-to: #1e3a8a;
+  --grad-foreground: #ffffff;
+  --lift-shadow: 0 8px 24px -12px rgb(0 0 0 / 0.6);
+  --pattern: #60a5fa;
+  --pattern-opacity: 0.05;
+  /* Chart marks, validated against the dark --surface (#111a2e). */
+  --chart-bar: #3987e5;
+  --chart-ref: #e6edf8;
+  /* Sticky header: a raised navy, a step lighter than the page. */
+  --header-bg: #111a2e;
+  --header-shadow: 0 6px 20px -12px rgb(0 0 0 / 0.7);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-on-band: var(--on-band);
+  --color-on-band-muted: var(--on-band-muted);
+  --color-cta: var(--cta);
+  --color-cta-hover: var(--cta-hover);
+  --color-cta-foreground: var(--cta-foreground);
+  --color-chart-bar: var(--chart-bar);
+  --color-chart-ref: var(--chart-ref);
+  --color-on-band-hover: var(--on-band-hover);
+  --color-grad-from: var(--grad-from);
+  --color-grad-to: var(--grad-to);
+  --color-grad-foreground: var(--grad-foreground);
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html,
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* One visible keyboard-focus style everywhere, in the theme colour (mouse clicks don't show it). */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Static network-graph background. The SVG is used as a mask so it takes the theme colour. */
+.bg-pattern {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--pattern);
+  opacity: var(--pattern-opacity);
+  mask-image: url('/bg.svg');
+  mask-size: 1200px 800px;
+  mask-repeat: repeat;
+}
+
+.hero-band {
+  background: linear-gradient(
+    180deg,
+    var(--band-from) 0%,
+    var(--band-via) 55%,
+    var(--band-to) 100%
+  );
+}
+
+/*
+ * Interaction and motion. Every animation is 200ms or less, and nothing glows: hovered
+ * buttons lift by 1px and brighten slightly; hovered cards lift by 2px with a neutral
+ * shadow. Gradient position shifts give the buttons a little movement on hover.
+ */
+.btn-gradient {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.6rem;
+  font-weight: 600;
+  color: var(--grad-foreground);
+  background-image: linear-gradient(135deg, var(--grad-from), var(--grad-to), var(--grad-from));
+  background-size: 200% 100%;
+  background-position: 0% 0%;
+  transition:
+    background-position 200ms ease-out,
+    transform 150ms ease-out,
+    filter 150ms ease-out;
+}
+.btn-gradient:hover:not(:disabled) {
+  background-position: 100% 0%;
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+.btn-gradient:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+.btn-gradient:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Outline button with a gradient border (two backgrounds: surface inside, gradient edge). */
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.6rem;
+  font-weight: 500;
+  color: var(--foreground);
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    linear-gradient(135deg, var(--grad-from), var(--grad-to)) border-box;
+  transition:
+    transform 150ms ease-out,
+    background 150ms ease-out;
+}
+.btn-outline:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background:
+    linear-gradient(var(--surface-muted), var(--surface-muted)) padding-box,
+    linear-gradient(135deg, var(--grad-from), var(--grad-to)) border-box;
+}
+.btn-outline:active:not(:disabled) {
+  transform: scale(0.98);
+}
+.btn-outline:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Gradient border for highlighted cards. */
+.gradient-border {
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    linear-gradient(135deg, var(--grad-from), var(--grad-to)) border-box;
+}
+
+/* A plain card whose border turns into the gradient on hover. */
+.hover-gradient-border:hover {
+  border-color: transparent;
+  background:
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    linear-gradient(135deg, var(--grad-from), var(--grad-to)) border-box;
+}
+
+/* Gradient text for short labels and headings (never body text). */
+.text-gradient {
+  background-image: linear-gradient(135deg, var(--grad-from), var(--grad-to));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+/* On navy the dark end of the button gradient is unreadable as text: lighter blues instead. */
+.dark .text-gradient {
+  background-image: linear-gradient(135deg, #93c5fd, #60a5fa);
+}
+
+/* Cards that respond to hover. */
+.card-lift {
+  transition:
+    transform 200ms ease-out,
+    box-shadow 200ms ease-out,
+    border-color 200ms ease-out;
+}
+.card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--lift-shadow);
+}
+
+/* Entry animation: fade and rise. Stagger with an inline animation-delay. */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-rise {
+  animation: rise-in 200ms ease-out both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+dialog.modal[open] {
+  animation: pop-in 200ms ease-out both;
+}
+dialog.modal::backdrop {
+  background: rgb(11 27 63 / 0.45);
+  backdrop-filter: blur(2px);
+  animation: fade-in 200ms ease-out both;
+}
+.dark dialog.modal::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+
+.toast-enter {
+  animation: slide-in 200ms ease-out both;
+}
+
+.carousel-track {
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+.carousel-track > * {
+  scroll-snap-align: start;
+}
+
+.site-header {
+  background-color: var(--header-bg);
+  transition: box-shadow 200ms ease-out;
+}
+.site-header::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 1px;
+  background-image: linear-gradient(
+    90deg,
+    transparent,
+    var(--grad-from),
+    var(--grad-to),
+    transparent
+  );
+  opacity: 0.45;
+}
+.site-header[data-scrolled='true'] {
+  box-shadow: var(--header-shadow);
+}
+
+.nav-link {
+  position: relative;
+  isolation: isolate;
+  border-radius: 0.6rem;
+  font-weight: 700;
+}
+.nav-link::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background-image: linear-gradient(135deg, var(--grad-from), var(--grad-to));
+  opacity: 0;
+  transform: scale(0.94);
+  transition:
+    opacity 150ms ease-out,
+    transform 150ms ease-out;
+}
+.nav-link .nav-text {
+  background-image: linear-gradient(135deg, var(--grad-from), var(--grad-to));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  transition: color 150ms ease-out;
+}
+.dark .nav-link .nav-text {
+  background-image: linear-gradient(135deg, #93c5fd, #60a5fa);
+}
+.nav-link:hover::before,
+.nav-link[aria-current='page']::before {
+  opacity: 1;
+  transform: scale(1);
+}
+.nav-link:hover .nav-text,
+.nav-link[aria-current='page'] .nav-text {
+  background-image: none;
+  color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,17 @@
+**/node_modules
+**/dist
+**/.next
+**/coverage
+.git
+.github
+.env
+.env.*
+!.env.example
+*.md
+.private
+**/CLAUDE.md
+**/*.docx
+**/*.dump
+.vscode
+e2e/.artifacts
+eval/results/*.json
